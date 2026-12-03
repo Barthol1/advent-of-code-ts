@@ -1,0 +1,2 @@
+const colorPattern = 'roygbv';
+
