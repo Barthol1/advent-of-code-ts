@@ -1,12 +1,10 @@
-import { open } from 'fs/promises';
+import { readFileSync } from 'fs';
 
-export default async function getLines(file: string) {
-    const fileHandle = await open(file);
-    const lines: string[] = [];
-
-    for await (const line of fileHandle.readLines()) {
-        lines.push(line);
-    }
-
-    return lines;
+export default function getLines(file: string): string[] {
+    return readFileSync(file, 'utf8').split(/\r?\n/);
 }
+
+export function getCharacters(file: string): string[] {
+    return readFileSync(file, 'utf-8').split('');
+}
+    

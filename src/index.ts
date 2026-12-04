@@ -1,2 +1,2 @@
-import solve from "./2026/day01/part-2";
+import solve from "./2026/day02/part-1";
 solve();
